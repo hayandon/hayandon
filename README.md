@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Hayyan Fawad</h1>
+<h1 align="center">Hi 👋, I'm Muhammad Hayan</h1>
 
 <h3 align="center">
 Computer Science Student | Backend Developer | Database Enthusiast | AI Learner
